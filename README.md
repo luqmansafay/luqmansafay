@@ -1,16 +1,27 @@
-## Hi there 👋
+# Luqman Safay
 
-<!--
-**luqmansafay/luqmansafay** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder & developer at [LuqmanDev](https://luqmandev.com) — a Kabul-based software house.
 
-Here are some ideas to get you started:
+I build WordPress websites, custom PHP/Laravel web applications, e-commerce stores, landing pages and SEO-friendly business websites for clients in Afghanistan and abroad. I work in Pashto, Dari, Urdu and English.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- WordPress development & custom plugins
+- PHP / Laravel web applications
+- E-commerce stores
+- SEO & Local SEO
+- Landing pages
+
+## Projects
+- [Naturally Shilajit](https://naturallyshilajit.com) — online store
+- [PashtoSphere](https://pashtosphere.com) — Pashto literature platform
+- [Learnza](https://learnza.net) — online education platform
+- [TTSVerse](https://ttsverse.live) — text-to-speech tools
+- [NanoWren](https://nanowren.site) — Flow Pilot Chrome extension
+- [Smart RTL Post](https://wordpress.org/plugins/smart-rtl-post/) — WordPress plugin
+- [Admin Credentials Editor](https://wordpress.org/plugins/admin-credentials-editor/) — WordPress plugin
+- [HESWCO](https://heswco-ngo.org) — NGO website (English/Dari)
+
+## Contact
+- Website: https://luqmandev.com
+- WhatsApp: https://wa.me/93771557847
+- LinkedIn: https://www.linkedin.com/in/luqman-safay/
